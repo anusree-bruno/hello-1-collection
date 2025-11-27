@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "hello-2",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
